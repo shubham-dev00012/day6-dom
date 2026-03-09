@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEST</title>
+</head>
+
+<body>
+    <h1 id="heading-id">
+        Heading
+    </h1>
+    <p id="paragraph-id">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, aliquam aut. Culpa, veritatis at modi non
+        obcaecati inventore minus eveniet amet recusandae nulla necessitatibus repellat ipsum vitae praesentium quod
+        dolorem?
+    </p>
+    <button id="button-id" type="submit">submit button
+    </button>
+</body>
+<script>
+    const heading = document.getElementById("heading-id");
+
+    console.log(heading.innerText);
+    heading.innerText = "this is a not a heading tag ";
+
+    const button = document.getElementById("button-id");
+
+    button.addEventListener("click", function () {
+        button.innerText = "please wait....";
+        button.disabled = true;
+        
+        document.body.style.background="black";
+        document.body.style.color = "white";
+    });
+
+
+
+</script>
+
+</html>
